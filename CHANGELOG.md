@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.12.3](https://github.com/City-of-Helsinki/hauki/compare/hauki-v1.12.2...hauki-v1.12.3) (2026-12-15)
+
+
+### Dependencies
+
+* Bump django from 5.2.17 to 5.2.20 ([2413d7f](https://github.com/City-of-Helsinki/hauki/commit/2413d7f172d75f994b4645533fb0280602f8f402))
+
 ## [1.12.2](https://github.com/City-of-Helsinki/hauki/compare/hauki-v1.12.1...hauki-v1.12.2) (2026-11-10)
 
 
